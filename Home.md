@@ -6,8 +6,6 @@ Welcome to my Reading list
 
 * Liu Wang;Ruiqing Li;Jiaxin Zhu;Guangdong Bai;Haoyu Wang. A Large-Scale Empirical Study of COVID-19 Themed GitHub Repositories. 2021 IEEE 45th Annual Computers, Software, and Applications Conference (COMPSAC) 以COVID-19为主题的GH开源项目（数量：67k）为其主要的研究对象，研究项目的出现与发展关于时间、地区/国家的变化关系，同时研究了其发展的趋势与流行度的变化。
 
-* Denae Ford, Margaret-Anne Storey, Thomas Zimmermann, Christian Bird, Sonia Jaffe, Chandra Maddila, Jenna L. Butler, Brian Houck, and Nachiappan Nagappan. 2021. A Tale of Two Cities: Software Developers Working from Home during the COVID-19 Pandemic. ACM Trans. Softw. Eng. Methodol. 31, 2, Article 27 (April 2022), 37 pages. 主要以问卷的形式进行研究，展现了程序员（在这篇文献中更侧重软件开发相关岗位的从业者）对于疫情对他们生活所造成的影响莫衷一是的态度，但问卷的设置较为二维，并不太能体现更加细致的区分。
-
 * A Deep Dive into the Impact of COVID-19 on Software Development.Paulo Silveira;Umme Ayda Mannan;Eduardo Santana Almeida;Nachi Nagappan;David Lo;Pavneet Singh Kochhar;Cuiyun Gao;Iftekhar Ahmed. IEEE Transactions on Software Engineering 2021 以GH上top100的Java项目为对象展开研究调查，同时辅以问卷调差的方式，主要侧重软件开发者。以对项目的不同操作定义项目的8个特征，分析特征在疫情前后的变化，研究方法较为简单。survey方面，受访者的回答表现出多元化的倾向。
 
 * Open-Source Software engagement and participation on Github pre and during the covid-19 pandemic. DEPARTMENT OF INFORMATICS AND MEDIA, UPPSALA UNIVERSITY.Master Thesis Research. Master’s Programme in Social Sciences 对疫情爆发前后程序员在GH网站上的活动做了较多的分析，指出在Covid-19爆发期间GH上开源项目的参与与投入有增加的趋势。但我认为笔者并没有考虑到GH网站所存在的影响力、用户量的扩张趋势，推到结论的过程较为武断。
