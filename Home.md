@@ -8,25 +8,6 @@ Welcome to my Reading list
 
 * A Deep Dive into the Impact of COVID-19 on Software Development.Paulo Silveira;Umme Ayda Mannan;Eduardo Santana Almeida;Nachi Nagappan;David Lo;Pavneet Singh Kochhar;Cuiyun Gao;Iftekhar Ahmed. IEEE Transactions on Software Engineering 2021 以GH上top100的Java项目为对象展开研究调查，同时辅以问卷调差的方式，主要侧重软件开发者。以对项目的不同操作定义项目的8个特征，分析特征在疫情前后的变化，研究方法较为简单。survey方面，受访者的回答表现出多元化的倾向。
 
-* Open-Source Software engagement and participation on Github pre and during the covid-19 pandemic. DEPARTMENT OF INFORMATICS AND MEDIA, UPPSALA UNIVERSITY.Master Thesis Research. Master’s Programme in Social Sciences 对疫情爆发前后程序员在GH网站上的活动做了较多的分析，指出在Covid-19爆发期间GH上开源项目的参与与投入有增加的趋势。但我认为笔者并没有考虑到GH网站所存在的影响力、用户量的扩张趋势，推到结论的过程较为武断。
-
 * Yabing Liu, Chloe Kliman-Silver, and Alan Mislove. The tweets they are a-changin': Evolution of Twitter users and behavior. Proc. of AAAI ICWSM, 2014. 数据集非常大，涵盖2006-2013七年间380亿的推文与3800万用户，已此前对于twitter的研究结果或作为结论、或作为论据进行了大量的十分细致的结合分析，但由于立足点太过宏观，只采用的较简单的研究方法（折线图，也未作定量化的趋势分析），私以为有泛泛而谈之嫌。
 
-* C. Lo, J. Cheng, J. Leskovec. Understanding Online Collection Growth Over Time: A Case Study of Pinterest. Proc. of WWW, 2017.
-
-* Luca Maria Aiello, Nicola Barbieri. Evolution of Ego-networks in Social Media with Link Recommendations. Proc. of ACM WSDM, 2017.
-
-* Zhi Yang, Jilong Xue, Christo Wilson, Ben Y. Zhao, and Yafei Dai. Process-driven Analysis of Dynamics in Online Social Interactions. Proc. of ACM COSN, 2015.
-
-* [FSE'14] A large scale study of programming languages and code quality in github 使用回归分析的方式进行code quality的研究，使用LDA对project应用领域进行标记，可以学习其对GH数据集进行处理的方式
-
-* [COMPSAC'19] Empirical Analysis of the Growth and Challenges of New Programming Languages 仅仅使用SO的数据集进行语言演进进程的分析，侧重该网站上的用户行为。使用score与interaction score表示平均post质量，从而量化研究SO上new language resource是否充分。
-
-* [IMC'07]The lifecyle of a youtube video: phase, content and popularity I tube, you tube, everybody tubes: analyzing the world's largest user generated content video system 对Youtube video的流行演进进行了十分详细的分析
-
-* Partha Chakraborty, Rifat Shahriyar, Anindya Iqbal, Gias Uddin, How do developers discuss and support new programming languages in technical Q&A site? An empirical study of Go, Swift, and Rust in Stack Overflow, Information and Software Technology, 2021 结合GitHub&Stack Overflow的数据，对Rust，Swift，Go语言的发展进行分析
-
-* Bissyande T.F., Lo D., Jiang L., Reveillere L., Klein J., Traon Y.L. Got issues? Who cares about it? A large scale investigation of issue trackers from GitHub. 2013 IEEE 24th International Symposium on Software Reliability Engineering (ISSRE), IEEE (2013) 使用GitHub Issue事件进行研究与分析
-
-* P. S. Kochhar, D. Wijedasa and D. Lo, "A large scale study of multiple programming languages and code quality", Proceedings of the IEEE 23rd International Conference on Software Analysis Evolution and Reengineering (SANER’16), pp. 563-573, 2016
 
