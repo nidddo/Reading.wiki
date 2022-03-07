@@ -4,8 +4,6 @@
 
 * Bissyande T.F., Lo D., Jiang L., Reveillere L., Klein J., Traon Y.L. Got issues? Who cares about it? A large scale investigation of issue trackers from GitHub. 2013 IEEE 24th International Symposium on Software Reliability Engineering (ISSRE), IEEE (2013) 使用GitHub Issue事件进行研究与分析
 
-* [FSE'14] A large scale study of programming languages and code quality in github 使用回归分析的方式进行code quality的研究，使用LDA对project应用领域进行标记，可以学习其对GH数据集进行处理的方式
-
 * M. Storey, A. Zagalsky, F. F. Filho, L. Singer and D. M. German, "How Social and Communication Channels Shape and Challenge a Participatory Culture in Software Development," in IEEE Transactions on Software Engineering, vol. 43, no. 2, pp. 185-204, 1 Feb. 2017, doi: 10.1109/TSE.2016.2584053.
 本文聚焦GitHub这一软件开发者社交平台，详尽地研究了GitHub平台中软件开发者的人口统计学特征与GitHub的活动特征
 
