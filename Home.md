@@ -9,3 +9,5 @@ Welcome to my Reading list
 * A Deep Dive into the Impact of COVID-19 on Software Development.Paulo Silveira;Umme Ayda Mannan;Eduardo Santana Almeida;Nachi Nagappan;David Lo;Pavneet Singh Kochhar;Cuiyun Gao;Iftekhar Ahmed. IEEE Transactions on Software Engineering 2021 以GH上top100的Java项目为对象展开研究调查，同时辅以问卷调差的方式，主要侧重软件开发者。以对项目的不同操作定义项目的8个特征，分析特征在疫情前后的变化，研究方法较为简单。survey方面，受访者的回答表现出多元化的倾向。
 
 * Yabing Liu, Chloe Kliman-Silver, and Alan Mislove. The tweets they are a-changin': Evolution of Twitter users and behavior. Proc. of AAAI ICWSM, 2014. 数据集非常大，涵盖2006-2013七年间380亿的推文与3800万用户，已此前对于twitter的研究结果或作为结论、或作为论据进行了大量的十分细致的结合分析，但由于立足点太过宏观，只采用的较简单的研究方法（折线图，也未作定量化的趋势分析），私以为有泛泛而谈之嫌。
+
+* Bogdan Vasilescu, Yue Yu, Huaimin Wang, Premkumar Devanbu, and Vladimir Filkov. 2015. Quality and productivity outcomes relating to continuous integration in GitHub. In <i>Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering</i> (<i>ESEC/FSE 2015</i>). Association for Computing Machinery, New York, NY, USA, 805–816. DOI:https://doi.org/10.1145/2786805.2786850  聚焦软件编程中“软件集成”的这一步骤，利用GitHub项目中关于流程指标和结果的数据进行持续集成的辨别，同时研究了团队贡献在项目中的影响。
