@@ -1,6 +1,10 @@
 * Open-Source Software engagement and participation on Github pre and during the covid-19 pandemic. DEPARTMENT OF INFORMATICS AND MEDIA, UPPSALA UNIVERSITY.Master Thesis Research. Master’s Programme in Social Sciences 对疫情爆发前后程序员在GH网站上的活动做了较多的分析，指出在Covid-19爆发期间GH上开源项目的参与与投入有增加的趋势。但我认为笔者并没有考虑到GH网站所存在的影响力、用户量的扩张趋势，推到结论的过程较为武断。
 
 * P. S. Kochhar, D. Wijedasa and D. Lo, "A large scale study of multiple programming languages and code quality", Proceedings of the IEEE 23rd International Conference on Software Analysis Evolution and Reengineering (SANER’16), pp. 563-573, 2016
+    1. LDA模型的了解，了解其原理与代码实现
+    2. （unmerged）commit log的获取，并进行代码实践
+    3. 从commit log中进行bug识别与分类（10%sample+keyword识别得到类别、使用SVM进行分类、人工抽样检验分类结果）
+    4. 使用NBR回归模型描述一系列预测指标与结果之间的关系（选择NBR：数据本身具有较大的分散性Var>Mean），将语言的分类、bug的分类进行交叉对比，得到了较为丰富的结论
 
 * Bissyande T.F., Lo D., Jiang L., Reveillere L., Klein J., Traon Y.L. Got issues? Who cares about it? A large scale investigation of issue trackers from GitHub. 2013 IEEE 24th International Symposium on Software Reliability Engineering (ISSRE), IEEE (2013) 使用GitHub Issue事件进行研究与分析
 
@@ -14,3 +18,21 @@ Journal of Systems and Software”, Volume 146, 2018, Pages 112-129, ISSN 0164-1
 * G. Gousios, "The GHTorent dataset and tool suite," 2013 10th Working Conference on Mining Software Repositories (MSR), 2013, pp. 233-236, doi: 10.1109/MSR.2013.6624034. 对GitHub提供的rest api进行了较为详细的介绍，基于rest api设计了[GHTorrent项目](https://github.com/ghtorrent/ghtorrent.org )，用以更好地利用api中的数据（主要是排除了5000/h的请求限制），但也提出了利用rest api进行研究的一些缺陷（无法体现实体的删除信息、行为时间戳并不直观、**Pull request行为存在的一些混乱情况**，如未通过GH的merge行为，rest本身的缺陷）
 
 * Gharehyazie, M., Ray, B., Keshani, M. et al. Cross-project code clones in GitHub. Empir Software Eng 24, 1538–1573 (2019). https://doi.org/10.1007/s10664-018-9648-z 关于GitHub网站中clone行为的研究，使用Decked工具进行克隆搜索，发现了一些结果：跨项目克隆现象十分普遍，并研究了这些克隆的来源
+
+* Bissyande T.F., Lo D., Jiang L., Reveillere L., Klein J., Traon Y.L. Got issues? Who cares about it? A large scale investigation of issue trackers from GitHub. 2013 IEEE 24th International Symposium on Software Reliability Engineering (ISSRE), IEEE (2013) 使用GitHub Issue事件进行研究与分析，分析了Issue的类型、Issue与repo各种属性的关系、Issue的历程
+
+* Libo Li, Frank Goethals, Bart Baesens, Monique Snoeck, "Predicting software revision outcomes on GitHub using structural holes theory", Computer Networks, Volume 114, 2017
+    1.内容上
+        1. 成果：对GitHub上PullRequest的结果，即accept/reject及其处理时间（software revision outcomes）进行预测
+        2. 将在线用户对OSS的贡献分为feedbacks and suggestions和revision，即GH中的Issue/PullRequestComment事件与PullRequest事件
+        3. 使用GitHub follow关系网、PullRequest Sender与Reciever的其他特征共同探究其与一次software revision处理结果的关系，使用Survival Analysis将社交网络关系与用户的其他特征联系起来
+        4. 使用覆盖时间长度较短的数据集（13天），但以7天为一组（共六组）使用交叉验证的方式，使结果具有一定的普适性（对此也应用文献佐证）
+    2. 方法上
+        1. ego-centric social network analysis，Structural Hole theory，使用effective size, efficiency, Hierachy作为预测指标
+        2. 统计分析方法：Survival Analysis（以Coxph为风险函数，对此进行了Literature review），交叉验证，Friedman's test，并使用AUC进行模型评估
+
+* K. Gallaba and S. McIntosh, "Use and Misuse of Continuous Integration Features: An Empirical Study of Projects That (Mis)Use Travis CI," in IEEE Transactions on Software Engineering, vol. 46, no. 1, pp. 33-50, 1 Jan. 2020, doi: 10.1109/TSE.2018.2838131. 研究GitHub种9312个OSS对TRAVIS CI的使用与滥用，并提出了针对违反TRAVIS CI检查与去除的GRETEL工具
+
+* H. Silva Borges and M. T. Valente, "How Do Developers Promote Open Source Projects?," in Computer, vol. 52, no. 8, pp. 27-33, Aug. 2019, doi: 10.1109/MC.2018.2888770. 研究GitHub项目的推广渠道，使用100个GitHub热门项目作为研究对象，并得到各个推广渠道的不同方面与优劣，并研究HackerNews对开源项目推广的重要性。
+
+* Bogdan Vasilescu, Yue Yu, Huaimin Wang, Premkumar Devanbu, and Vladimir Filkov. 2015. Quality and productivity outcomes relating to continuous integration in GitHub. In <i>Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering</i> (<i>ESEC/FSE 2015</i>). Association for Computing Machinery, New York, NY, USA, 805–816. DOI:https://doi.org/10.1145/2786805.2786850  聚焦软件编程中“软件集成”的这一步骤，利用GitHub项目中关于流程指标和结果的数据进行持续集成的辨别，同时研究了团队贡献在项目中的影响。
