@@ -36,3 +36,10 @@ Journal of Systems and Software”, Volume 146, 2018, Pages 112-129, ISSN 0164-1
 * H. Silva Borges and M. T. Valente, "How Do Developers Promote Open Source Projects?," in Computer, vol. 52, no. 8, pp. 27-33, Aug. 2019, doi: 10.1109/MC.2018.2888770. 研究GitHub项目的推广渠道，使用100个GitHub热门项目作为研究对象，并得到各个推广渠道的不同方面与优劣，并研究HackerNews对开源项目推广的重要性。
 
 * Bogdan Vasilescu, Yue Yu, Huaimin Wang, Premkumar Devanbu, and Vladimir Filkov. 2015. Quality and productivity outcomes relating to continuous integration in GitHub. In <i>Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering</i> (<i>ESEC/FSE 2015</i>). Association for Computing Machinery, New York, NY, USA, 805–816. DOI:https://doi.org/10.1145/2786805.2786850  聚焦软件编程中“软件集成”的这一步骤，利用GitHub项目中关于流程指标和结果的数据进行持续集成的辨别，同时研究了团队贡献在项目中的影响。
+
+* M. Storey, A. Zagalsky, F. F. Filho, L. Singer and D. M. German, "How Social and Communication Channels Shape and Challenge a Participatory Culture in Software Development," in IEEE Transactions on Software Engineering, vol. 43, no. 2, pp. 185-204, 1 Feb. 2017, doi: 10.1109/TSE.2016.2584053.
+notes: 作者对在线社交的不同方式对软件开发的作用与影响开展了非常多的研究，本篇文章是在其现有的研究的基础上，采用survey的方式直接对话软件开发者，探究在线社交平台对软件开发产生了什么影响、如何产生影响以及社交平台对软件开发有什么挑战。
+    * 现有工作综述：community of practice的形成（潜在贡献者由接触开发项目的外围出发，逐步了解项目、提出issue，进而做出自己的贡献）；软件项目贡献：外化的（code）&隐性的（存在于载体中）；总结了不同时期的软件项目开发者的社交渠道（Fig1）
+    * 数据获取方法：对9000个最近活跃的在主页写入邮箱信息的GitHub用户进行问卷发放，共收获1449条有效答卷。https://github.com/thechiselgroup/desurvey
+    * 结果：软件开发者人口特征、软件开发者使用的不同交流渠道对比、社交平台对软件开发产生的挑战
+        * 挑战：对软件开发者（distraction、keeping up），对交流于合作（如何获得反馈、collaborative coding）、对社群的建立于社群的参与、内容/知识管理
