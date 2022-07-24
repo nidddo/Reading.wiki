@@ -43,3 +43,10 @@ notes: 作者对在线社交的不同方式对软件开发的作用与影响开�
     * 数据获取方法：对9000个最近活跃的在主页写入邮箱信息的GitHub用户进行问卷发放，共收获1449条有效答卷。https://github.com/thechiselgroup/desurvey
     * 结果：软件开发者人口特征、软件开发者使用的不同交流渠道对比、社交平台对软件开发产生的挑战
         * 挑战：对软件开发者（distraction、keeping up），对交流于合作（如何获得反馈、collaborative coding）、对社群的建立于社群的参与、内容/知识管理
+
+---
+
+## 2022.7.24
+### {Bao 21} Lingfeng Bao , Xin Xia , David Lo , and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE TSE, 2021.
+主要内容：
+* LTC: 开源项目的长期贡献者，通常是经验丰富的开发人员，开发经验丰富。对项目，贡献大量代码、解决错误问题报告、理解用户需求等等很多贡献。但对项目，80%的贡献者不是长期贡献者。
