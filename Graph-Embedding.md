@@ -1,18 +1,19 @@
 ## 2022-07-25
 ### {Huang20} Jui-Ting Huang, Ashish Sharma, Shuying Sun, Li Xia, David Zhang, Philip Pronin, Janani Padmanabhan, Giuseppe Ottaviano, Linjun Yang. Embedding-based Retrieval in Facebook Search. KDD'20.
 
-主要内容：
+**主要内容**：
 * 问题的提出：
 * 模型
     * 模型评估：recall@K
-    * 模型特征：
+    * 模型特征：双塔结构，两个encoder f&g+相似性方程s, 称为unified embedding。
+    其中不仅只有text embedding，还融入了location特征（），以及social embedding特征
     * 训练数据挖掘：
         * 使用点击样本为正样本，负样本的选择文中尝试了两个方式，其一为随机选择，另一为曝光未点击样本，前者的效果远好于后者：
 实验结果显示，使用曝光未点击样本作为负样本效果要远远差于随机采样作为负样本，原因是负样本偏差：在真实的召回场景中，绝大多数负样本都是easy negative，而曝光未点击样本是hard negative，只使用hard negative学习embedding，将会使学习到的embedding偏离真实的召回场景。（https://zhuanlan.zhihu.com/p/441910564）
         * 正样本的选择：点击/曝光，点击样本是用户想要的样本，曝光样本（检索是排名器的近似，其不同点在于其可以快速执行，所有给用户留下印象的样本都是有意义的）
 实验结果显示两种选择都是同样积极的
 
-Points:
+**Points**:
 * **A/B Test**: AB测试是一种随机测试/试验（_探索未知，不同于实验：测试已知_），将两个不同的东西（AB）进行假设比较。又称对照试验、双盲实验。
 * embedding嵌入: also called representaion learning, 表示学习。 In essence, embedding is a way to represent a sparse vector of ids as a dense feature vector, which is also called semantic embedding in that it can often learn the semantics.
 * 推荐系统：检索层retrieval layer+召回层recall layer+精度层precision layer。
