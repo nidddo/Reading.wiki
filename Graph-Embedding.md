@@ -6,7 +6,7 @@
 * 模型
     * 模型评估：recall@K
     * 模型特征：双塔结构，两个encoder f&g+相似性方程s, 称为unified embedding。
-    其中不仅只有text embedding，还融入了location特征（），以及social embedding特征
+      > 其中不仅只有text embedding，还融入了location特征以及social embedding特征
     * 训练数据挖掘：
         * 使用点击样本为正样本，负样本的选择文中尝试了两个方式，其一为随机选择，另一为曝光未点击样本，前者的效果远好于后者：
 实验结果显示，使用曝光未点击样本作为负样本效果要远远差于随机采样作为负样本，原因是负样本偏差：在真实的召回场景中，绝大多数负样本都是easy negative，而曝光未点击样本是hard negative，只使用hard negative学习embedding，将会使学习到的embedding偏离真实的召回场景。（https://zhuanlan.zhihu.com/p/441910564）
