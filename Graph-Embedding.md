@@ -30,3 +30,9 @@
     * 困难样本： 预测时与真值标签误差较大的样本。
     * 简单样本： 预测时与真值标签误差较小的样本
 * 超参数：超参通常指在算法或模型开始之前必须确定，无法在计算过程中更新的参数
+
+
+## 2022-07-27
+### {Guo21} Huifeng Guo, Bo Chen, Ruiming Tang, Weinan Zhang, Zhenguo Li, Xiuqiang He. An Embedding Learning Framework for Numerical Features in CTR Prediction. KDD'2021.
+
+感想：这篇文章是华为Noah's Ark Lab与上海交通大学合作的项目。
