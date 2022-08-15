@@ -6,7 +6,7 @@
 * Numerous stories on language transitions suggest that even experienced programmers have difficulty learning new languages.
 
 **主要内容** 
-文章关注
+程序员的固有经验是否会对其进行新语言的学习造成干扰？文章在会造成干扰的前提假设下，使用Stack Overflow数据集对18种编程语言进行了探究，在450个问题中发现了276个干扰实例。文章进一步对这种干扰的成因进行研究，对16个专业程序员进行半结构化访谈
 
 **补充内容**
 * **Kotlin与Java** 
