@@ -5,7 +5,7 @@
 **meterial**
 * Numerous stories on language transitions suggest that even experienced programmers have difficulty learning new languages.
 
-**主要内容**
+**主要内容** \\
 文章关注
 
 **补充内容**
