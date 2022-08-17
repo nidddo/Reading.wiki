@@ -57,9 +57,19 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 
 **meteriral**
 
-**主要内容**
+**主要内容** Rust语言的开发是为了解决常见且可能造成破坏性的内存安全相关漏洞，但使用新语言也会带来一定的麻烦和复杂。文章使用便结构化访谈与问卷调查相结合的方法探究Rust语言使用的好处与挑战。
 
 **篇章结构**
+1. **Introduction** 
+2. **Background**
+3. **Method**
+4. **Participants**
+5. **How is Rust Being Used**
+6. **Benefits and Drawbacks of Rust**
+7. **Organizational adoption of Rust**
+8. **Disscussion and Recommendations**
+9. **Related work**
+10. **Conclusion**
 
 **详细要点**
 
