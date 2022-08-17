@@ -1,6 +1,26 @@
+### {} Kelsey R. Fulton, Anna Chan, Daniel Votipka, Michael Hicks and Michelle L. Mazurek. "Benefits and Drawbacks of Adopting a Secure Programming Language: Rust as a Case Study. " Proc of SOUPS, 2021.
+
+**Date** 
+
+**Keywords**
+
+**meteriral**
+
+**主要内容**
+
+**篇章结构**
+
+**详细要点**
+
+**个人感想**
+
+**补充内容**
+
 ### {Shrestha'20} Shrestha, Nischal and Botta, Colton and Barik, Titus and Parnin, Chris. Here We Go Again: Why is It Difficult for Developers to Learn Another Programming Language? Proc of ICSE, 2020.
 
 **Date** 2022-08-15
+
+**Keywords** Programming language transicion, Stack Overflow, semi-construcative survey
 
 **meterial**
 * Numerous stories on language transitions suggest that even experienced programmers have difficulty learning new languages.
