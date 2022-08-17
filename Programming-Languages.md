@@ -56,16 +56,22 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 **Keywords** 
 
 **meteriral**
+* Relatively recently, Google developed Go [14] and Mozilla developed Rust [33] to be practical but secure alternatives to C and C++; these languages aim to be fast, low-level, and type- and memory-safe [34,40].
+* Rust and Go have been rising in popularity—IEEE’s 2019 Top Programming languages list ranks them 17 and 10, respectively—but C and C++ continue to occupy top spots (3 and 4).
+* While Go is extremely popular, Rust’s popularity has also risen sharply in the last few years [9,15,34,39,46].
 
 **主要内容** Rust语言的开发是为了解决常见且可能造成破坏性的内存安全相关漏洞，但使用新语言也会带来一定的麻烦和复杂。文章使用便结构化访谈与问卷调查相结合的方法探究Rust语言使用的好处与挑战。
 
 **篇章结构**
-1. **Introduction** 
-2. **Background**
-3. **Method**
-4. **Participants**
+1. **Introduction** 介绍文章的核心内容  
+对Rust语言与Go语言引入的背景、与当前的流行度进行简要的介绍；介绍文章的研究方法；对文章的研究结果进行概括。
+2. **Background**  
+本节介绍了Rust的基本设置以及它如何实现这些好处。
+3. **Method**  
+介绍开展研究所使用的方法。介绍了半结构化采访以及问卷调查的基本情况，包括受访者选取、调查程序/步骤、数据分析方法，并简要分析了研究方法存在的限制。
+4. **Participants** 这一部分介绍了接受interview/survey的受访者/调查者的个人情况。
 5. **How is Rust Being Used**
-6. **Benefits and Drawbacks of Rust**
+6. **Benefits and Drawbacks of Rust** Rust与语言技术方面、语言学习、Rust生态系统以及Rust对开发的影响相关的优缺点
 7. **Organizational adoption of Rust**
 8. **Disscussion and Recommendations**
 9. **Related work**
@@ -74,7 +80,8 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 **详细要点**
 
 **个人感想**
+问题的设置：How is Rust being used? Application, Popularity, Porting and interoperating, Unsafe Block
 
 **补充内容**
 * **SOUPS** Symposium On Usable Privacy and Security, USENIX出版社，CCF-C 网络与信息安全方向会议
-
+* **Krippendorff**
