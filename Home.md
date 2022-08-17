@@ -1,4 +1,26 @@
-Welcome to my Reading list
+Welcome to my Reading list！
+
+## Template
+
+### {}
+
+**Date** 
+
+**Keywords**
+
+**meteriral**
+
+**主要内容**
+
+**篇章结构**
+
+**详细要点**
+
+**个人感想**
+
+**补充内容**
+
+## Grocery Box
 
 * Vanessa Klotzman, Farima Farmahinifarahani, and Cristina Lopes. 2021. Public Software Development Activity During the Pandemic. In ACM / IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM) (ESEM ’21), October 11–15, 2021, Bari, Italy. 聚焦于程序员的贡献，使用GH与SO两个网站的数据进行对比研究，但对于GH网站的研究较为简单，仅进行了整体性数量上的简单统计与线性拟合，缺乏对于用户的细致分类与差别化研究。
 
@@ -11,3 +33,4 @@ Welcome to my Reading list
 * Yabing Liu, Chloe Kliman-Silver, and Alan Mislove. The tweets they are a-changin': Evolution of Twitter users and behavior. Proc. of AAAI ICWSM, 2014. 数据集非常大，涵盖2006-2013七年间380亿的推文与3800万用户，已此前对于twitter的研究结果或作为结论、或作为论据进行了大量的十分细致的结合分析，但由于立足点太过宏观，只采用的较简单的研究方法（折线图，也未作定量化的趋势分析），私以为有泛泛而谈之嫌。
 
 * Bogdan Vasilescu, Yue Yu, Huaimin Wang, Premkumar Devanbu, and Vladimir Filkov. 2015. Quality and productivity outcomes relating to continuous integration in GitHub. In <i>Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering</i> (<i>ESEC/FSE 2015</i>). Association for Computing Machinery, New York, NY, USA, 805–816. DOI:https://doi.org/10.1145/2786805.2786850  聚焦软件编程中“软件集成”的这一步骤，利用GitHub项目中关于流程指标和结果的数据进行持续集成的辨别，同时研究了团队贡献在项目中的影响。
+
