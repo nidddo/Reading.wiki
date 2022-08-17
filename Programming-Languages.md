@@ -1,9 +1,7 @@
 ## {Shrestha'20} Here We Go Again: Why is It Difficult for Developers to Learn Another Programming Language? Proc of ICSE, 2020.  
-**Date** 2022-08-15
-
-**Keywords** Programming language transicion, Stack Overflow, semi-construcative survey
-
-**Author** Shrestha, Nischal and Botta, Colton and Barik, Titus and Parnin, Chris. 
+**Date** 2022-08-15  
+**Author** Shrestha, Nischal and Botta, Colton and Barik, Titus and Parnin, Chris.   
+**Keywords** Programming language transicion, Stack Overflow, semi-construcative survey  
 
 **meterial**
 * Numerous stories on language transitions suggest that even experienced programmers have difficulty learning new languages.
@@ -51,12 +49,11 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 * **Empirical Research** Empirical research is defined as any study whose conclusions are exclusively derived from concrete, verifiable evidence. The term empirical basically means that it is guided by scientific experimentation and/or evidence. Likewise, a study is empirical when it uses real-world evidence in investigating its assertions. [source](https://research.com/research/what-is-empirical-research#:~:text=Empirical%20research%20is%20defined%20as%20any%20study%20whose,it%20uses%20real-world%20evidence%20in%20investigating%20its%20assertions.)
 
 
-## {Fulton'21} "Benefits and Drawbacks of Adopting a Secure Programming Language: Rust as a Case Study. " Proc of SOUPS, 2021.  
-**Date** 2022-08-17
+## {Fulton'21} "Benefits and Drawbacks of Adopting a Secure Programming Language: Rust as a Case Study." Proc of SOUPS, 2021.  
 
-**Keywords**
-
+**Date** 2022-08-17  
 **Author** Kelsey R. Fulton, Anna Chan, Daniel Votipka, Michael Hicks and Michelle L. Mazurek.
+**Keywords** 
 
 **meteriral**
 
