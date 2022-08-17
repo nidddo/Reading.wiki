@@ -1,7 +1,7 @@
 ## {Shrestha'20} Here We Go Again: Why is It Difficult for Developers to Learn Another Programming Language? Proc of ICSE, 2020.  
 **Date** 2022-08-15  
 **Author** Shrestha, Nischal and Botta, Colton and Barik, Titus and Parnin, Chris.   
-**Keywords** Programming language transicion, Stack Overflow, semi-construcative survey  
+**Keywords** Programming language transicion, Stack Overflow, semi-structured interview  
 
 **meterial**
 * Numerous stories on language transitions suggest that even experienced programmers have difficulty learning new languages.
@@ -52,7 +52,7 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 ## {Fulton'21} "Benefits and Drawbacks of Adopting a Secure Programming Language: Rust as a Case Study." Proc of SOUPS, 2021.  
 
 **Date** 2022-08-17  
-**Author** Kelsey R. Fulton, Anna Chan, Daniel Votipka, Michael Hicks and Michelle L. Mazurek.
+**Author** Kelsey R. Fulton, Anna Chan, Daniel Votipka, Michael Hicks and Michelle L. Mazurek.  
 **Keywords** 
 
 **meteriral**
@@ -66,4 +66,5 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 **个人感想**
 
 **补充内容**
+* **SOUPS** Symposium On Usable Privacy and Security, USENIX出版社，CCF-C 网络与信息安全方向会议
 
