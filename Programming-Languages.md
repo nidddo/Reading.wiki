@@ -4,7 +4,7 @@
 
 **Keywords** Programming language transicion, Stack Overflow, semi-construcative survey
 
-**Autho** Shrestha, Nischal and Botta, Colton and Barik, Titus and Parnin, Chris. 
+**Author** Shrestha, Nischal and Botta, Colton and Barik, Titus and Parnin, Chris. 
 
 **meterial**
 * Numerous stories on language transitions suggest that even experienced programmers have difficulty learning new languages.
