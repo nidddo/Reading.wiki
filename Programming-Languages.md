@@ -96,6 +96,7 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 * Unfortunately, Rust is known to have a steep learning curve and is difficult to program in practice [1, 73]. The ease with which programmers can write code that violates Rust’s safety rules and is rejected by the Rust compiler comes down to two reasons. First, Rust’s safety mechanism is unique, and the related grammar and semantics are very different from traditional systems programming languages (e.g., C/C++) [30]. Thus, it is difficult for programmers to migrate the programming experience they have gained from other languages to coding in Rust [51]. Second, the design philosophy of Rust is to reject all suspicious code and force programmers to prove their code follows all safety rules. Rust’s safety checks are strict, sometimes overly so, making Rust code hard to be compiled.
 *Rust is still evolving [10, 67]. Learning Rust is a continuous process, and programming Rust in practice often involves studying how to apply a safety rule under a particular coding context. Thus, we do not differentiate learning from programming in this paper.
 * Unfortunately, Rust’s safety rules are complex [13, 52] and some are counterintuitive [43].
+* In this paper, we focus on understanding programming challenges when coding safe code, since safe code must strictly follow Rust’s safety mechanism, and it is used much more often than unsafe code in Rust programs [43]
 
 **主要内容** Rust是一种以安全性与高效率为主要特征的新兴编程语言，文章关注Rust的安全性规则所带来的编程与学习挑战，使用实证研究与问卷调查相结合的方法，研究了Rust安全规则的使用问题，为Rust学习者、Rust程序员与Rust语言设计者提供学习工作参考。
 
@@ -110,8 +111,16 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 
 **详细要点**
 * Rust编程语言是Mozilla开发的一种新兴编程语言，由于Rust安全性与高效率的特征，现已吸引极高的关注度。然而Rust的安全机制在赋予Rust极强性能的同时，也为初学者的学习与程序员编程造成了一定的困难。文章以促进Rust语言学习与编程作为核心目的，从识别Rust安全规则所带来的挑战的角度阐释这个目标，在RQ的指引下，使用Stack Overflow的数据集进行了实证研究，并开展了一项在线调查，通过收集程序员对特定问题的回答验证实证研究的结果。
-* 文章首先对Rust语言的安全机制与Rust编译器对Rust编程的错误信息提示进行了一定的调研。Rust的安全机制围绕两个关键概念，所有权和寿命
+* 文章首先对Rust语言的安全机制与Rust编译器对Rust编程的错误信息提示进行了一定的调研。Rust的安全机制围绕两个关键概念，所有权和寿命，这一部分为Rust的安全代码，需要遵守Rust的安全机制编程规则。此外，Rust允许程序员使用“unsafe”关键字绕过一些安全检查并执行不安全操作（例如指针操作、调用不安全函数）。在具体的编程实践中，使用Rust安全代码的频率远高于使用unsafe Rust，出于简化考虑，这篇文章只关注Rust的安全代码所存在的编程挑战。
+* 文章使用SO的数据进行实证研究，分别构建了一个大数据集和一个小数据集用于统计分析和手动检查。大数据集由SO上所有带有Rust标签的posts组成，共有15509个问题记录；从中作者随机抽取了100个问题并进行手动检查，构成小数据集。
+    * RQ1：Rust的哪些安全规则难以理解？  
+为了研究这个问题，文章在在小数据集中构建了根本违规原因的分类方法，并由如下发现：Rust的安全机制可能难以应用于具体的使用场景，同时，与所有权相关的问题相比，生存期计算问题更具挑战性。
+    * RQ2：什么时候安全规则更容易混淆？  
+为此，文章在大数据集中应用LDA算法，并发现：当应用于不同代码结构时，同一规则具有不同的难度等级，而当应用于同一代码结构时，不同规则具有不同难度等级。
+    * RQ3：评估Rust编译器的错误提示信息。  
+文章利用在RQ1中发现的110个error来评估编译器是否为程序员提供了理解安全规则违规的所有必要信息。为此，文章首先进行认知任务分析以确定Rust程序员为理解错误信息所采取的步骤。随后，文章按照这些步骤分析每个步骤所需的信息是否在每个违规的错误消息中提供。研究发现，Rust编译器可能无法提供理解违反Rust安全规则所需的所有信息。
+* 此外，文章在Qualtrics中开展调查对实证研究中的发现进行验证。文章设计了四个Rust project，除PB外，PA，PC，PD都包含RQ1中研究的部分错误而无法成功编译。在问卷带哦差中，文章想参与者展示这些project，并进行相应问题的提问。
 
-**个人感想**
+**个人感想** 文章同样使用SO的数据进行研究分析，并设计真实的Rust项目，使用调查的方式对实证研究的结果进行验证，这种方式较为新颖，十分有借鉴意义。然而SO的数据集可能存在一定的缺陷，由于这些问题是提问者无法自己解决而post在SO网站中寻求解答的，它们可能比日常实践中的所遇到的编程错误更困难，从而造成一定的偏差。
 
 **补充内容**
