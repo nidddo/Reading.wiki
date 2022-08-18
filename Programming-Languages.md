@@ -88,3 +88,30 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 
 ## {Zhu22} Shuofei Zhu, Ziyi Zhang, Boqin Qin, Aiping Xiong, Linhai Song. Learning and programming challenges of rust: a mixed-methods study. Proc of ICSE, 2022.
 
+**Date** 2022-08-18  
+**Keywords** Rust; Programming Challenges; Empirical Study; Online Survey
+
+**meteriral**
+* Rust is a new programming language designed to build safe and efficient systems software [31, 36]. The key innovation of Rust is its suite of safety rules that are checked against during compilation to catch memory-safety and thread-safety issues. Alongside the language’s safety mechanism, Rust maintains its compiled executable programs to be as efficient as C programs. Due to its safety and efficiency, Rust has become increasingly popular; it has been rated the most beloved programming language every year since 2016 [55–59, 61] and was the fifth fastest growing language on GitHub in 2018 [37]. Rust has already been adopted by many opensource programmers and big tech companies to build safety-critical software [28, 34, 41, 42, 45, 54]
+* Unfortunately, Rust is known to have a steep learning curve and is difficult to program in practice [1, 73]. The ease with which programmers can write code that violates Rust’s safety rules and is rejected by the Rust compiler comes down to two reasons. First, Rust’s safety mechanism is unique, and the related grammar and semantics are very different from traditional systems programming languages (e.g., C/C++) [30]. Thus, it is difficult for programmers to migrate the programming experience they have gained from other languages to coding in Rust [51]. Second, the design philosophy of Rust is to reject all suspicious code and force programmers to prove their code follows all safety rules. Rust’s safety checks are strict, sometimes overly so, making Rust code hard to be compiled.
+*Rust is still evolving [10, 67]. Learning Rust is a continuous process, and programming Rust in practice often involves studying how to apply a safety rule under a particular coding context. Thus, we do not differentiate learning from programming in this paper.
+* Unfortunately, Rust’s safety rules are complex [13, 52] and some are counterintuitive [43].
+
+**主要内容** Rust是一种以安全性与高效率为主要特征的新兴编程语言，文章关注Rust的安全性规则所带来的编程与学习挑战，使用实证研究与问卷调查相结合的方法，研究了Rust安全规则的使用问题，为Rust学习者、Rust程序员与Rust语言设计者提供学习工作参考。
+
+**篇章结构**
+1. **Introduction** 由Rust的基本信息（time，popularity，application）引入，并进行Rust语言安全机制的介绍，使用案例说明了在具体编码场景下应用Rust安全机制的复杂性，以及编写Rust编译器接受的程序的难度。提出文章需要解决的核心问题,提出文章为解决问题所设置的RQ,提出针对每个RQ文章所使用的数据集与研究方法，并总结了文章的贡献地方。
+2. **Background** 本节介绍了该项目的一些背景，包括Rust的安全机制和Rust编译器提供的违反安全规则的信息。
+3. **Emperical Study on Stack Overflow**
+4. **Survey**
+5. **Discussion** 讨论了我们研究的意义、对其有效性的威胁以及我们减少这些威胁影响的程序
+6. **Related Work**
+7. **Conclusion** 
+
+**详细要点**
+* Rust编程语言是Mozilla开发的一种新兴编程语言，由于Rust安全性与高效率的特征，现已吸引极高的关注度。然而Rust的安全机制在赋予Rust极强性能的同时，也为初学者的学习与程序员编程造成了一定的困难。文章以促进Rust语言学习与编程作为核心目的，从识别Rust安全规则所带来的挑战的角度阐释这个目标，在RQ的指引下，使用Stack Overflow的数据集进行了实证研究，并开展了一项在线调查，通过收集程序员对特定问题的回答验证实证研究的结果。
+* 文章首先对Rust语言的安全机制与Rust编译器对Rust编程的错误信息提示进行了一定的调研。Rust的安全机制围绕两个关键概念，所有权和寿命
+
+**个人感想**
+
+**补充内容**
