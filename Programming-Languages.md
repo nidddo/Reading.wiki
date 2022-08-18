@@ -85,3 +85,6 @@ Kotlin与Java相兼容，即Java所使用的库/Java代码可以在Kotlin程序�
 **补充内容**
 * **SOUPS** Symposium On Usable Privacy and Security, USENIX出版社，CCF-C 网络与信息安全方向会议
 * **Krippendorff**
+
+## {Zhu22} Shuofei Zhu, Ziyi Zhang, Boqin Qin, Aiping Xiong, Linhai Song. Learning and programming challenges of rust: a mixed-methods study. Proc of ICSE, 2022.
+
