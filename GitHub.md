@@ -50,15 +50,24 @@ notes: 作者对在线社交的不同方式对软件开发的作用与影响开�
 ### {Bao 21} Lingfeng Bao , Xin Xia , David Lo , and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE TSE, 2021.
 **meterial**  
 * 为什么选择GitHub进行研究
-* 使用GHTorrent的数据，为什么以及是如何让使用的，GH Torren的数据长什么样？
-* 提特征的角度，针对repo的LTC预测问题：developer profile, repository profile, developer monthly activity, repository monthly activity, and collaboration network
+* 使用GHTorrent的数据，为什么以及是如何让使用的，GH Torren的数据长什么样？这篇文章使用GHTorrent进行数据收集，收集star数量最多的917个pj，详细考察他们收集数据的方法。
+* 提特征的角度，针对repo的LTC预测问题：developer profile, repository profile, developer monthly activity（用户在这个项目第一个月的活动历史，主要原因是该预测问题的问题设置，所以选择了仅仅一个月的时间）, repository monthly activity, and collaboration network
 * LTC往往对。。很重要
+* 对一个预测问题模型的分析角度，RQ1~4
 
 主要内容：
 * LTC: 开源项目的长期贡献者，通常是经验丰富的开发人员，开发经验丰富。对项目，贡献大量代码、解决错误问题报告、理解用户需求等等很多贡献。但对项目，80%的贡献者不是长期贡献者。
 
-文章组织脉络：
-* Introduction： 提出核心研究对象 LTC堆OSS项目发展的重要性，再堆已有工作进行综述，同时引出已有工作的不足，使用小数据集并且只关注十分有限的信息。
+篇章结构：
+* Introduction： 提出核心研究对象 LTC堆OSS项目发展的重要性，再堆已有工作进行综述，同时引出已有工作的不足，使用小数据集并且只关注十分有限的信息。随后引出文章的4个RQ，介绍文章的贡献以及结构安排。
+* **experiment setup** 介绍数据集、过滤的特征、预测模型以及评估指标
+* **RQ** 对4个RQ的分析
+* 意图以及需要证实的风险
+* 相关工作
+* 总结文章与未来工作
+
+详细要点：
+
 
 TIPS：
 * 对于一些开发人员来说，他们在项目中的首次提交时间可能早于他们的GITHUB帐户的创建时间。这可能是因为一些项目是从其他托管平台（例如GitLab、Bitbucket）迁移而来的。由于无法获得这些账号在项目中的所有活动，这篇文章将这些开发者排除在项目之外。
