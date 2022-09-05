@@ -46,7 +46,7 @@ notes: 作者对在线社交的不同方式对软件开发的作用与影响开�
 
 ---
 
-## 2022.7.24
+## 2022.7.24 9.5
 ### {Bao 21} Lingfeng Bao , Xin Xia , David Lo , and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE TSE, 2021.
 主要内容：
 * LTC: 开源项目的长期贡献者，通常是经验丰富的开发人员，开发经验丰富。对项目，贡献大量代码、解决错误问题报告、理解用户需求等等很多贡献。但对项目，80%的贡献者不是长期贡献者。
