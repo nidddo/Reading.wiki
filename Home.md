@@ -33,3 +33,22 @@ Welcome to my Reading list！
 
 * Bogdan Vasilescu, Yue Yu, Huaimin Wang, Premkumar Devanbu, and Vladimir Filkov. 2015. Quality and productivity outcomes relating to continuous integration in GitHub. In <i>Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering</i> (<i>ESEC/FSE 2015</i>). Association for Computing Machinery, New York, NY, USA, 805–816. DOI:https://doi.org/10.1145/2786805.2786850  聚焦软件编程中“软件集成”的这一步骤，利用GitHub项目中关于流程指标和结果的数据进行持续集成的辨别，同时研究了团队贡献在项目中的影响。
 
+
+# Reading List
+* [Understanding "watchers" on GitHub](https://dl.acm.org/doi/abs/10.1145/2597073.2597114) MSR CCF-C
+* [Sentiment analysis of commit comments in GitHub: an empirical study](https://dl.acm.org/doi/abs/10.1145/2597073.2597118) MSR 14 ccf-c
+* [Understanding the Factors That Impact the Popularity of GitHub Repositories](https://ieeexplore.ieee.org/abstract/document/7816479) ICSME16 ccf-b
+* [Why and how developers fork what from whom in GitHub](https://link.springer.com/article/10.1007/s10664-016-9436-6) ESE17 ccf-b
+* [An insight into the pull requests of GitHub](https://dl.acm.org/doi/abs/10.1145/2597073.2597121) MSR14 ccf-b
+* [A first look at unfollowing behavior on GitHub](https://www.sciencedirect.com/science/article/pii/S095058491830185X) IST19 ccf-b
+* [A study of external community contribution to open-source projects on GitHub](https://dl.acm.org/doi/abs/10.1145/2597073.2597113) msr12 ccfb
+* [Characterization and Prediction of Popular Projects on GitHub](https://ieeexplore.ieee.org/abstract/document/8754436) COMPSAC19 ccfc
+* [An Empirical Evaluation of GitHub Copilot's Code Suggestions](https://ieeexplore.ieee.org/abstract/document/9796235) MSR22 ccfb
+* [Mining the Technical Roles of GitHub Users](https://www.sciencedirect.com/science/article/pii/S0950584920302275) IST21 ccfb
+* [How Does the Shift to GitHub Impact Project Collaboration?](https://ieeexplore.ieee.org/abstract/document/7816497) ICSME 16 ccfb
+* [GitcProc: a tool for processing and classifying GitHub commits](https://dl.acm.org/doi/abs/10.1145/3092703.3098230) ISSTA17 ccfa
+* **[Socio-technical evolution of the Ruby ecosystem in GitHub](https://ieeexplore.ieee.org/abstract/document/7884607)** SANER17 CCF-B
+* **[Developer onboarding in GitHub: the role of prior social links and language experience](https://dl.acm.org/doi/abs/10.1145/2786805.2786854)** FSE/ESEC15 ccf-a
+* [Curating GitHub for engineered software projects](https://link.springer.com/article/10.1007/s10664-017-9512-6) ESE17 ccf-b
+* [RepoSkillMiner: Identifying software expertise from GitHub repositories using Natural Language Processing](https://ieeexplore.ieee.org/abstract/document/9286058) ASE20 ccf-b
+
