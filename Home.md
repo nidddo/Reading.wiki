@@ -51,4 +51,12 @@ Welcome to my Reading list！
 * **[Developer onboarding in GitHub: the role of prior social links and language experience](https://dl.acm.org/doi/abs/10.1145/2786805.2786854)** FSE/ESEC15 ccf-a
 * [Curating GitHub for engineered software projects](https://link.springer.com/article/10.1007/s10664-017-9512-6) ESE17 ccf-b
 * [RepoSkillMiner: Identifying software expertise from GitHub repositories using Natural Language Processing](https://ieeexplore.ieee.org/abstract/document/9286058) ASE20 ccf-b
+* [Understanding inactive yet available assignees in GitHub](https://www.sciencedirect.com/science/article/pii/S0950584917304457) IST17 CCF-B
+* [Categorizing the Content of GitHub README Files](https://link.springer.com/article/10.1007/s10664-018-9660-3) ESE'19 CCf-B
+* [Is this GitHub project maintained? Measuring the level of maintenance activity of open-source projects](https://www.sciencedirect.com/science/article/pii/S0950584920300240) IST'20 CCF-B
+
+
+
+* [Community formation and detection on GitHub collaboration networks](https://dl.acm.org/doi/abs/10.1145/3487351.3488278) asonam'21
+* [Studying Software Developer Expertise and Contributions in Stack Overflow and GitHub](https://ieeexplore.ieee.org/abstract/document/9240693) ICSME20 CCF-B
 
