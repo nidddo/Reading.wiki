@@ -54,9 +54,16 @@ Welcome to my Reading list！
 * [Understanding inactive yet available assignees in GitHub](https://www.sciencedirect.com/science/article/pii/S0950584917304457) IST17 CCF-B
 * [Categorizing the Content of GitHub README Files](https://link.springer.com/article/10.1007/s10664-018-9660-3) ESE'19 CCf-B
 * [Is this GitHub project maintained? Measuring the level of maintenance activity of open-source projects](https://www.sciencedirect.com/science/article/pii/S0950584920300240) IST'20 CCF-B
+* [](https://ieeexplore.ieee.org/abstract/document/7832909/) MSR'16 CCF-B
+* [Whom are you going to call? determinants of @-mentions in Github discussions](https://link.springer.com/article/10.1007/s10664-019-09728-3) ESE'20 CCF-B
+* [The Relationship between Commit Message Detail and Defect Proneness in Java Projects on GitHub](https://ieeexplore.ieee.org/abstract/document/7832934) MSR'16
+* [Identifying unmaintained projects in github](https://dl.acm.org/doi/abs/10.1145/3239235.3240501) ESEM'18
+* [Consistent or not? An investigation of using Pull Request Template in GitHub](https://www.sciencedirect.com/science/article/pii/S0950584921002354) IST'22 CCF-B
 
+#### GitHub&Stack Overflow
+*[Predicting Good Configurations for GitHub and Stack Overflow Topic Models](https://ieeexplore.ieee.org/abstract/document/7832934) MSR'19
 
 
 * [Community formation and detection on GitHub collaboration networks](https://dl.acm.org/doi/abs/10.1145/3487351.3488278) asonam'21
 * [Studying Software Developer Expertise and Contributions in Stack Overflow and GitHub](https://ieeexplore.ieee.org/abstract/document/9240693) ICSME20 CCF-B
-
+* [Identifying bot activity in GitHub pull request and issue comments](https://ieeexplore.ieee.org/abstract/document/9474384)
